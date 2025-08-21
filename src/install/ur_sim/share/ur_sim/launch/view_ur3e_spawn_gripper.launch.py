@@ -1,0 +1,1 @@
+/home/admin-dev/ur_ws/src/ur_sim/launch/view_ur3e_spawn_gripper.launch.py

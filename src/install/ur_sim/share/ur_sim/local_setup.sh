@@ -1,0 +1,1 @@
+/home/admin-dev/ur_ws/src/build/ur_sim/ament_cmake_environment_hooks/local_setup.sh

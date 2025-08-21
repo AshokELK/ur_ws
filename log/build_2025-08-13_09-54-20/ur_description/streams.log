@@ -1,0 +1,226 @@
+[0.030s] Invoking command in '/home/chintu/ur_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur_description
+[0.196s] -- The C compiler identification is GNU 11.4.0
+[0.318s] -- The CXX compiler identification is GNU 11.4.0
+[0.329s] -- Detecting C compiler ABI info
+[0.445s] -- Detecting C compiler ABI info - done
+[0.452s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.452s] -- Detecting C compile features
+[0.452s] -- Detecting C compile features - done
+[0.456s] -- Detecting CXX compiler ABI info
+[0.580s] -- Detecting CXX compiler ABI info - done
+[0.587s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.587s] -- Detecting CXX compile features
+[0.587s] -- Detecting CXX compile features - done
+[0.594s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.824s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.934s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.980s] -- Found ament_cmake_pytest: 1.3.11 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[2.498s] -- Configuring done
+[2.501s] -- Generating done
+[2.502s] -- Build files have been written to: /home/chintu/ur_ws/build/ur_description
+[2.507s] Invoked command in '/home/chintu/ur_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur_description
+[2.509s] Invoking command in '/home/chintu/ur_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur_description -- -j8 -l8
+[2.557s] Invoked command in '/home/chintu/ur_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur_description -- -j8 -l8
+[2.559s] Invoking command in '/home/chintu/ur_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur_description
+[2.567s] -- Install configuration: ""
+[2.567s] -- Execute custom install script
+[2.568s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/initial_positions.yaml
+[2.579s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10/default_kinematics.yaml
+[2.590s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10/joint_limits.yaml
+[2.601s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10/physical_parameters.yaml
+[2.612s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10/visual_parameters.yaml
+[2.623s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10e/default_kinematics.yaml
+[2.634s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10e/joint_limits.yaml
+[2.646s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10e/physical_parameters.yaml
+[2.657s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur10e/visual_parameters.yaml
+[2.668s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur12e/default_kinematics.yaml
+[2.680s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur12e/joint_limits.yaml
+[2.691s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur12e/physical_parameters.yaml
+[2.702s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur12e/visual_parameters.yaml
+[2.714s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur15/default_kinematics.yaml
+[2.725s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur15/joint_limits.yaml
+[2.737s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur15/physical_parameters.yaml
+[2.749s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur15/visual_parameters.yaml
+[2.761s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur16e/default_kinematics.yaml
+[2.772s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur16e/joint_limits.yaml
+[2.783s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur16e/physical_parameters.yaml
+[2.795s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur16e/visual_parameters.yaml
+[2.806s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur20/default_kinematics.yaml
+[2.818s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur20/joint_limits.yaml
+[2.829s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur20/physical_parameters.yaml
+[2.841s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur20/visual_parameters.yaml
+[2.852s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3/default_kinematics.yaml
+[2.864s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3/joint_limits.yaml
+[2.876s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3/physical_parameters.yaml
+[2.888s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3/visual_parameters.yaml
+[2.900s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur30/default_kinematics.yaml
+[2.912s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur30/joint_limits.yaml
+[2.924s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur30/physical_parameters.yaml
+[2.936s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur30/visual_parameters.yaml
+[2.948s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3e/default_kinematics.yaml
+[2.960s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3e/joint_limits.yaml
+[2.971s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3e/physical_parameters.yaml
+[2.983s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur3e/visual_parameters.yaml
+[2.994s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5/default_kinematics.yaml
+[3.006s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5/joint_limits.yaml
+[3.017s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5/physical_parameters.yaml
+[3.028s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5/visual_parameters.yaml
+[3.041s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5e/default_kinematics.yaml
+[3.053s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5e/joint_limits.yaml
+[3.064s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5e/physical_parameters.yaml
+[3.076s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur5e/visual_parameters.yaml
+[3.088s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur7e/default_kinematics.yaml
+[3.100s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur7e/joint_limits.yaml
+[3.112s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur7e/physical_parameters.yaml
+[3.123s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/config/ur7e/visual_parameters.yaml
+[3.135s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/launch/view_ur.launch.py
+[3.149s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/base.stl
+[3.161s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/forearm.stl
+[3.173s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/shoulder.stl
+[3.185s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/upperarm.stl
+[3.196s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist1.stl
+[3.208s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist2.stl
+[3.220s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist3.stl
+[3.231s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/base.dae
+[3.243s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/forearm.dae
+[3.255s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/shoulder.dae
+[3.267s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/upperarm.dae
+[3.279s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist1.dae
+[3.290s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist2.dae
+[3.302s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist3.dae
+[3.314s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/base.stl
+[3.326s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/forearm.stl
+[3.338s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/shoulder.stl
+[3.350s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/upperarm.stl
+[3.362s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist1.stl
+[3.373s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist2.stl
+[3.385s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist3.stl
+[3.397s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/base.dae
+[3.409s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/forearm.dae
+[3.420s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/shoulder.dae
+[3.432s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/upperarm.dae
+[3.444s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist1.dae
+[3.455s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist2.dae
+[3.467s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist3.dae
+[3.478s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/LICENSE.txt
+[3.490s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/base.stl
+[3.501s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/forearm.stl
+[3.513s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/shoulder.stl
+[3.524s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/upperarm.stl
+[3.536s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist1.stl
+[3.548s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist2.stl
+[3.559s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist3.stl
+[3.571s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/UR15_DIFF_8bit_2K.jpg
+[3.582s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/base.dae
+[3.594s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/forearm.dae
+[3.605s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/shoulder.dae
+[3.617s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/upperarm.dae
+[3.629s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist1.dae
+[3.641s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist2.dae
+[3.652s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist3.dae
+[3.664s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/forearm.stl
+[3.675s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/upperarm.stl
+[3.686s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/forearm.dae
+[3.698s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/upperarm.dae
+[3.710s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/LICENSE.txt
+[3.722s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/base.stl
+[3.733s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/forearm.stl
+[3.745s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/shoulder.stl
+[3.756s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/upperarm.stl
+[3.767s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist1.stl
+[3.779s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist2.stl
+[3.790s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist3.stl
+[3.803s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/UR20_DIFF_8bit_2K.png
+[3.814s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/base.dae
+[3.826s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/forearm.dae
+[3.837s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/shoulder.dae
+[3.849s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/upperarm.dae
+[3.860s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist1.dae
+[3.871s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist2.dae
+[3.883s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist3.dae
+[3.895s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/base.stl
+[3.906s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/forearm.stl
+[3.918s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/shoulder.stl
+[3.929s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/upperarm.stl
+[3.941s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist1.stl
+[3.952s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist2.stl
+[3.963s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist3.stl
+[3.974s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/base.dae
+[3.985s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/forearm.dae
+[3.997s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/shoulder.dae
+[4.009s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/upperarm.dae
+[4.020s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist1.dae
+[4.032s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist2.dae
+[4.045s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist3.dae
+[4.056s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/LICENSE.txt
+[4.068s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/collision/forearm.stl
+[4.079s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/collision/upperarm.stl
+[4.091s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/visual/UR30_DIFF_8bit_2K.png
+[4.102s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/visual/forearm.dae
+[4.114s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur30/visual/upperarm.dae
+[4.125s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/base.stl
+[4.136s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/forearm.stl
+[4.148s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/shoulder.stl
+[4.159s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/upperarm.stl
+[4.170s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist1.stl
+[4.183s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist2.stl
+[4.194s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist3.stl
+[4.205s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/base.dae
+[4.217s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/forearm.dae
+[4.228s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/shoulder.dae
+[4.239s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/upperarm.dae
+[4.251s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist1.dae
+[4.263s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist2.dae
+[4.274s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist3.dae
+[4.287s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/base.stl
+[4.298s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/forearm.stl
+[4.309s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/shoulder.stl
+[4.321s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/upperarm.stl
+[4.332s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist1.stl
+[4.344s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist2.stl
+[4.355s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist3.stl
+[4.366s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/base.dae
+[4.377s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/forearm.dae
+[4.388s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/shoulder.dae
+[4.400s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/upperarm.dae
+[4.411s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist1.dae
+[4.422s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist2.dae
+[4.434s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist3.dae
+[4.445s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/base.stl
+[4.457s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/forearm.stl
+[4.469s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/shoulder.stl
+[4.480s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/upperarm.stl
+[4.492s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist1.stl
+[4.503s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist2.stl
+[4.515s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist3.stl
+[4.526s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/base.dae
+[4.538s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/forearm.dae
+[4.550s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/shoulder.dae
+[4.561s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/upperarm.dae
+[4.572s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist1.dae
+[4.584s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist2.dae
+[4.596s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist3.dae
+[4.607s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/rviz/view_robot.rviz
+[4.620s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/urdf/inc/ur_common.xacro
+[4.632s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/urdf/inc/ur_transmissions.xacro
+[4.644s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/urdf/ur.ros2_control.xacro
+[4.655s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/urdf/ur.urdf.xacro
+[4.666s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/urdf/ur_macro.xacro
+[4.678s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/test/test_ur_urdf_xacro.py
+[4.689s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/test/test_view_ur_launch.py
+[4.701s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ament_index/resource_index/package_run_dependencies/ur_description
+[4.713s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ament_index/resource_index/parent_prefix_path/ur_description
+[4.725s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.sh
+[4.737s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.dsv
+[4.749s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/environment/path.sh
+[4.760s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/environment/path.dsv
+[4.772s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/local_setup.bash
+[4.784s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/local_setup.sh
+[4.796s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/local_setup.zsh
+[4.808s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/local_setup.dsv
+[4.819s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/package.dsv
+[4.831s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ament_index/resource_index/packages/ur_description
+[4.842s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig.cmake
+[4.853s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig-version.cmake
+[4.864s] -- Symlinking: /home/chintu/ur_ws/install/ur_description/share/ur_description/package.xml
+[4.880s] Invoked command in '/home/chintu/ur_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur_description

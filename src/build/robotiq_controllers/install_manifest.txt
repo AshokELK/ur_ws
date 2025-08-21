@@ -1,0 +1,3 @@
+/home/admin-dev/ur_ws/src/install/robotiq_controllers/lib/librobotiq_controllers.so
+/home/admin-dev/ur_ws/src/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport.cmake
+/home/admin-dev/ur_ws/src/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport-noconfig.cmake

@@ -1,0 +1,1 @@
+/home/admin-dev/ur_ws/src/build/robotiq_controllers/ament_cmake_environment_hooks/local_setup.zsh

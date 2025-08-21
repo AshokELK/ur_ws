@@ -1,0 +1,79 @@
+[0.029s] Invoking command in '/home/chintu/ur_ws/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/ur_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur_sim
+[0.176s] -- The C compiler identification is GNU 11.4.0
+[0.297s] -- The CXX compiler identification is GNU 11.4.0
+[0.309s] -- Detecting C compiler ABI info
+[0.425s] -- Detecting C compiler ABI info - done
+[0.431s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.432s] -- Detecting C compile features
+[0.432s] -- Detecting C compile features - done
+[0.436s] -- Detecting CXX compiler ABI info
+[0.560s] -- Detecting CXX compiler ABI info - done
+[0.567s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.568s] -- Detecting CXX compile features
+[0.568s] -- Detecting CXX compile features - done
+[0.574s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.804s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.912s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.961s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[0.964s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.030s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.038s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.051s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.070s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.095s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.164s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.170s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.336s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.381s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.437s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.453s] -- Looking for pthread.h
+[1.568s] -- Looking for pthread.h - found
+[1.568s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.677s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.678s] -- Found Threads: TRUE  
+[1.751s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[1.785s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.918s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.919s] -- Added test 'lint_cmake' to check CMake code style
+[1.921s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.923s] -- Added test 'xmllint' to check XML markup files
+[1.925s] -- Configuring done
+[1.930s] -- Generating done
+[1.933s] -- Build files have been written to: /home/chintu/ur_ws/build/ur_sim
+[1.951s] Invoked command in '/home/chintu/ur_ws/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/ur_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur_sim
+[1.953s] Invoking command in '/home/chintu/ur_ws/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur_sim -- -j8 -l8
+[2.018s] Invoked command in '/home/chintu/ur_ws/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur_sim -- -j8 -l8
+[2.020s] Invoking command in '/home/chintu/ur_ws/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur_sim
+[2.029s] -- Install configuration: ""
+[2.029s] -- Execute custom install script
+[2.030s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/launch/spawn_ur3e.launch.py
+[2.041s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/launch/spawn_ur3e_gripper.launch.py
+[2.053s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/launch/view_ur3e_spawn.launch.py
+[2.064s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/launch/view_ur3e_spawn_gripper.launch.py
+[2.076s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/robotiq_gripper.ros2_control.xacro
+[2.088s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/robotiq_gripper_macro.xacro
+[2.099s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/ur3e.ros2_control.xacro
+[2.111s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/ur3e_macro.xacro
+[2.122s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/ur3e_spawn.urdf.xacro
+[2.133s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/urdf/ur3e_spawn_gripper.urdf.xacro
+[2.144s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/config/initial_positions.yaml
+[2.156s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/config/ur3e_controllers.yaml
+[2.167s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/config/ur3e_controllers_gripper.yaml
+[2.179s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/rviz/view_ur3e_spawn.rviz
+[2.191s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/rviz/view_ur3e_spawn_gripper.rviz
+[2.202s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ament_index/resource_index/package_run_dependencies/ur_sim
+[2.215s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ament_index/resource_index/parent_prefix_path/ur_sim
+[2.227s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/environment/ament_prefix_path.sh
+[2.238s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/environment/ament_prefix_path.dsv
+[2.249s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/environment/path.sh
+[2.262s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/environment/path.dsv
+[2.273s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/local_setup.bash
+[2.285s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/local_setup.sh
+[2.297s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/local_setup.zsh
+[2.309s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/local_setup.dsv
+[2.321s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/package.dsv
+[2.333s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ament_index/resource_index/packages/ur_sim
+[2.345s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/cmake/ur_simConfig.cmake
+[2.357s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/cmake/ur_simConfig-version.cmake
+[2.368s] -- Symlinking: /home/chintu/ur_ws/install/ur_sim/share/ur_sim/package.xml
+[2.383s] Invoked command in '/home/chintu/ur_ws/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur_sim

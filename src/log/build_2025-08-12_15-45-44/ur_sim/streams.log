@@ -1,0 +1,72 @@
+[0.029s] Invoking command in '/home/admin-dev/ur_ws/src/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/admin-dev/ur_ws/src/ur_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/admin-dev/ur_ws/src/install/ur_sim
+[0.123s] -- The C compiler identification is GNU 11.4.0
+[0.225s] -- The CXX compiler identification is GNU 11.4.0
+[0.238s] -- Detecting C compiler ABI info
+[0.362s] -- Detecting C compiler ABI info - done
+[0.376s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.377s] -- Detecting C compile features
+[0.378s] -- Detecting C compile features - done
+[0.383s] -- Detecting CXX compiler ABI info
+[0.575s] -- Detecting CXX compiler ABI info - done
+[0.591s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.591s] -- Detecting CXX compile features
+[0.593s] -- Detecting CXX compile features - done
+[0.600s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.293s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.420s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.490s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[1.493s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.601s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.612s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.628s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.652s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.689s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.782s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.788s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.950s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.999s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.066s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.082s] -- Looking for pthread.h
+[2.191s] -- Looking for pthread.h - found
+[2.191s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.311s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.311s] -- Found Threads: TRUE  
+[2.416s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[2.477s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.618s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.618s] -- Added test 'lint_cmake' to check CMake code style
+[2.619s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.622s] -- Added test 'xmllint' to check XML markup files
+[2.632s] -- Configuring done
+[2.632s] -- Generating done
+[2.637s] -- Build files have been written to: /home/admin-dev/ur_ws/src/build/ur_sim
+[2.649s] Invoked command in '/home/admin-dev/ur_ws/src/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/admin-dev/ur_ws/src/ur_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/admin-dev/ur_ws/src/install/ur_sim
+[2.651s] Invoking command in '/home/admin-dev/ur_ws/src/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/admin-dev/ur_ws/src/build/ur_sim -- -j4 -l4
+[2.696s] Invoked command in '/home/admin-dev/ur_ws/src/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/admin-dev/ur_ws/src/build/ur_sim -- -j4 -l4
+[2.698s] Invoking command in '/home/admin-dev/ur_ws/src/build/ur_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/admin-dev/ur_ws/src/build/ur_sim
+[2.709s] -- Install configuration: ""
+[2.710s] -- Execute custom install script
+[2.711s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/launch/spawn_ur3e.launch.py
+[2.725s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/launch/view_ur3e_spawn.launch.py
+[2.739s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/urdf/ur3e.ros2_control.xacro
+[2.751s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/urdf/ur3e_macro.xacro
+[2.762s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/urdf/ur3e_spawn.urdf.xacro
+[2.772s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/config/initial_positions.yaml
+[2.786s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/config/ur3e_controllers.yaml
+[2.797s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/rviz/view_ur3e_spawn.rviz
+[2.808s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ament_index/resource_index/package_run_dependencies/ur_sim
+[2.818s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ament_index/resource_index/parent_prefix_path/ur_sim
+[2.829s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/environment/ament_prefix_path.sh
+[2.842s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/environment/ament_prefix_path.dsv
+[2.854s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/environment/path.sh
+[2.871s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/environment/path.dsv
+[2.885s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/local_setup.bash
+[2.900s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/local_setup.sh
+[2.915s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/local_setup.zsh
+[2.926s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/local_setup.dsv
+[2.939s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/package.dsv
+[2.951s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ament_index/resource_index/packages/ur_sim
+[2.965s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/cmake/ur_simConfig.cmake
+[2.976s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/cmake/ur_simConfig-version.cmake
+[2.987s] -- Symlinking: /home/admin-dev/ur_ws/src/install/ur_sim/share/ur_sim/package.xml
+[2.999s] Invoked command in '/home/admin-dev/ur_ws/src/build/ur_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/admin-dev/Desktop/281140/qcar_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/admin-dev/ur_ws/src/build/ur_sim

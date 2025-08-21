@@ -1,0 +1,60 @@
+[0.053s] Invoking command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/ur3e_spawn_gripper_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config
+[0.176s] -- The C compiler identification is GNU 11.4.0
+[0.277s] -- The CXX compiler identification is GNU 11.4.0
+[0.288s] -- Detecting C compiler ABI info
+[0.381s] -- Detecting C compiler ABI info - done
+[0.387s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.387s] -- Detecting C compile features
+[0.388s] -- Detecting C compile features - done
+[0.391s] -- Detecting CXX compiler ABI info
+[0.494s] -- Detecting CXX compiler ABI info - done
+[0.500s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.500s] -- Detecting CXX compile features
+[0.501s] -- Detecting CXX compile features - done
+[0.506s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.663s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.737s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.855s] -- Configuring done
+[0.858s] -- Generating done
+[0.859s] -- Build files have been written to: /home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config
+[0.865s] Invoked command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake /home/chintu/ur_ws/src/ur3e_spawn_gripper_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config
+[0.866s] Invoking command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config -- -j8 -l8
+[0.920s] Invoked command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --build /home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config -- -j8 -l8
+[0.922s] Invoking command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config
+[0.933s] -- Install configuration: ""
+[0.933s] -- Execute custom install script
+[0.934s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ament_index/resource_index/package_run_dependencies/ur3e_spawn_gripper_moveit_config
+[0.947s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ament_index/resource_index/parent_prefix_path/ur3e_spawn_gripper_moveit_config
+[0.959s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/environment/ament_prefix_path.sh
+[0.972s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/environment/ament_prefix_path.dsv
+[0.984s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/environment/path.sh
+[0.997s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/environment/path.dsv
+[1.011s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/local_setup.bash
+[1.025s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/local_setup.sh
+[1.038s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/local_setup.zsh
+[1.051s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/local_setup.dsv
+[1.064s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/package.dsv
+[1.076s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ament_index/resource_index/packages/ur3e_spawn_gripper_moveit_config
+[1.089s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/cmake/ur3e_spawn_gripper_moveit_configConfig.cmake
+[1.102s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/cmake/ur3e_spawn_gripper_moveit_configConfig-version.cmake
+[1.115s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/package.xml
+[1.131s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/demo.launch.py
+[1.143s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/move_group.launch.py
+[1.156s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/moveit_rviz.launch.py
+[1.168s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/rsp.launch.py
+[1.180s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/setup_assistant.launch.py
+[1.192s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/spawn_controllers.launch.py
+[1.205s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/static_virtual_joint_tfs.launch.py
+[1.217s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/launch/warehouse_db.launch.py
+[1.234s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/initial_positions.yaml
+[1.246s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/joint_limits.yaml
+[1.259s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/kinematics.yaml
+[1.272s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/moveit.rviz
+[1.284s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/moveit_controllers.yaml
+[1.297s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/pilz_cartesian_limits.yaml
+[1.311s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/ros2_controllers.yaml
+[1.324s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/ur.ros2_control.xacro
+[1.337s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/ur.srdf
+[1.350s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/config/ur.urdf.xacro
+[1.362s] -- Symlinking: /home/chintu/ur_ws/install/ur3e_spawn_gripper_moveit_config/share/ur3e_spawn_gripper_moveit_config/.setup_assistant
+[1.379s] Invoked command in '/home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chintu/ur_ws/install/ur_sim:/home/chintu/traffic_ws/install/qcar_traffic:/home/chintu/traffic_ws/install/qcar_track:/home/chintu/traffic_ws/install/qcar_slam:/home/chintu/traffic_ws/install/qcar:/home/chintu/traffic_ws/install/qcar_cv:/opt/ros/humble /usr/bin/cmake --install /home/chintu/ur_ws/build/ur3e_spawn_gripper_moveit_config
